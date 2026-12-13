@@ -1,14 +1,15 @@
 <h1 align="center">Hi, I'm Nguyễn Hoàng Nam 👋🦆</h1>
+<p align="center"><img src="./assets/holiday-header.svg" width="100%" alt="Christmas at EricNem’s corner — Giáng sinh an lành" /></p>
 <p align="center"><b>Building APIs. Learning in public.</b><br /><sub>C# &amp; .NET · APIs · Coffee &amp; lo-fi</sub></p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1200&amp;color=BD93F9&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=55&amp;lines=Hi+there!+Welcome+to+my+little+corner.;Learning+C%23%2C+.NET+%26+Node.js;Coffee%2C+code%2C+and+one+more+commit.;Hope+you+have+a+good+day!" width="560" alt="Welcome! Learning C#, .NET and Node.js, one commit at a time." /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1200&amp;color=E1BD79&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=55&amp;lines=Hi+there!+Welcome+to+my+little+corner.;Learning+C%23%2C+.NET+%26+Node.js;Coffee%2C+code%2C+and+Christmas+cheer.;Hope+you+have+a+good+day!" width="560" alt="Welcome! Learning C#, .NET and Node.js, one commit at a time." /></a>
 </p>
 
 <p align="center">
-  <a href="mailto:nemnguyenhoang2907@gmail.com"><img src="https://img.shields.io/badge/Email-282A36?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF79C6" alt="Email Nam" /></a>
-  <a href="https://www.facebook.com/Nemsadboiz2907"><img src="https://img.shields.io/badge/Facebook-282A36?style=for-the-badge&amp;logo=facebook&amp;logoColor=BD93F9" alt="Facebook" /></a>
-  <a href="https://discord.com/users/935763643721711626"><img src="https://img.shields.io/badge/Discord-282A36?style=for-the-badge&amp;logo=discord&amp;logoColor=BD93F9" alt="Discord" /></a>
+  <a href="mailto:nemnguyenhoang2907@gmail.com"><img src="https://img.shields.io/badge/Email-132B23?style=for-the-badge&amp;logo=gmail&amp;logoColor=D96864" alt="Email Nam" /></a>
+  <a href="https://www.facebook.com/Nemsadboiz2907"><img src="https://img.shields.io/badge/Facebook-132B23?style=for-the-badge&amp;logo=facebook&amp;logoColor=E1BD79" alt="Facebook" /></a>
+  <a href="https://discord.com/users/935763643721711626"><img src="https://img.shields.io/badge/Discord-132B23?style=for-the-badge&amp;logo=discord&amp;logoColor=E1BD79" alt="Discord" /></a>
 </p>
 
 <p align="center"><a href="#about-me">About</a> · <a href="#discord-and-spotify">Discord + Spotify</a> · <a href="#tech-stack">Tech stack</a> · <a href="#github-activity">Activity</a> · <a href="#off-the-keyboard">Off the keyboard</a></p>
@@ -33,7 +34,7 @@ I'm **Nam**, a developer learning to build useful things with **C# and .NET**. M
 ## 💬 Discord & 🎵 Spotify
 
 <p align="center">
-  <a href="https://discord.com/users/935763643721711626"><img src="https://lanyard.cnrad.dev/api/935763643721711626?theme=dark&amp;bg=282a36&amp;animated=true&amp;animatedDecoration=true&amp;showDisplayName=true&amp;borderRadius=16px" width="480" alt="Nam on Discord, including Spotify activity when shared" /></a>
+  <a href="https://discord.com/users/935763643721711626"><img src="https://lanyard.cnrad.dev/api/935763643721711626?theme=dark&amp;bg=132b23&amp;animated=true&amp;animatedDecoration=true&amp;showDisplayName=true&amp;borderRadius=16px" width="480" alt="Nam on Discord, including Spotify activity when shared" /></a>
 </p>
 
 <p align="center">
@@ -128,5 +129,7 @@ Coffee-shop study sessions, lo-fi music, and a relaxing game when a bug needs a 
 </details>
 
 ---
+
+<p align="center"><img src="./assets/holiday-footer.svg" width="100%" alt="Tết an khang — lời chúc năm mới từ Nam" /></p>
 
 <p align="center"><b>Have an idea? Let's build something useful. 🤝</b><br />Always happy to talk code, learning, and new ideas.<br /><br /><a href="mailto:nemnguyenhoang2907@gmail.com">nemnguyenhoang2907@gmail.com</a></p>

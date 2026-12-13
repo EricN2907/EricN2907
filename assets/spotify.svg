@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="132" viewBox="0 0 480 132" role="img" aria-labelledby="title desc">
 <title id="title">Spotify — connection paused</title>
 <desc id="desc">The Spotify widget cannot retrieve music until its account connection is renewed. No playback information is available.</desc>
-<rect x="0.5" y="0.5" width="479" height="131" rx="16" fill="#282a36" stroke="#44475a"/>
+<rect x="0.5" y="0.5" width="479" height="131" rx="16" fill="#132b23" stroke="#385047"/>
 <circle cx="58" cy="66" r="28" fill="#1db954"/>
 <g fill="none" stroke="#17251d" stroke-width="4" stroke-linecap="round"><path d="M40 58 Q59 48 77 59"/><path d="M43 66 Q59 58 74 67"/><path d="M47 74 Q59 69 71 76"/></g>
 <g font-family="Segoe UI,Arial,sans-serif"><text x="106" y="39" font-size="12" font-weight="700" letter-spacing="2" fill="#1ed760">SPOTIFY</text><text x="106" y="67" font-size="20" font-weight="600" fill="#f8f8f2">Connection paused</text><text x="106" y="92" font-size="13" fill="#c8cbd8">Music returns when the account reconnects.</text></g>
