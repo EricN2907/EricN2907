@@ -12,7 +12,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #ff6e96;
+            fill: #e1bd79;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -21,7 +21,7 @@
           }
 
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #f8f8f2;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #f2ead7;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -32,25 +32,25 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8f8f2;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f2ead7;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
 
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #79dafa;
+      fill: #d96864;
       display: none;
     }
 
     .rank-circle-rim {
-      stroke: #ff6e96;
+      stroke: #e1bd79;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #ff6e96;
+      stroke: #e1bd79;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -66,7 +66,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 118.81496820309752;
+        stroke-dashoffset: 118.71775506915863;
       }
     }
 
@@ -104,7 +104,7 @@
           height="99%"
           stroke="#e4e2e2"
           width="449"
-          fill="#282a36"
+          fill="#132b23"
           stroke-opacity="0"
         />
 

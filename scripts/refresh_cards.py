@@ -10,9 +10,9 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = [
     {"file": "trophies-mobile.svg", "url": "https://trophy.ryglcloud.net/?username=EricN2907&theme=dracula&no-frame=true&no-bg=true&margin-w=8&column=2&row=4", "markers": ["Commits", "Followers"]},
-    {"file": "stats.svg", "url": "https://github-readme-stats-fork.vercel.app/api?username=EricN2907&theme=dracula&hide_border=true&include_all_commits=true&disable_animations=true", "markers": ["Total Commits", "Total PRs"]},
-    {"file": "languages.svg", "url": "https://github-readme-stats-fork.vercel.app/api/top-langs/?username=EricN2907&theme=dracula&hide_border=true&layout=compact&disable_animations=true", "markers": ["Most Used Languages"]},
-    {"file": "streak.svg", "url": "https://streak-stats.demolab.com/?user=EricN2907&theme=dracula&hide_border=true&disable_animations=true", "markers": ["Total Contributions", "Current Streak"]},
+    {"file": "stats.svg", "url": "https://github-readme-stats-fork.vercel.app/api?username=EricN2907&theme=dracula&hide_border=true&include_all_commits=true&disable_animations=true&bg_color=132b23&title_color=e1bd79&text_color=f2ead7&icon_color=d96864&ring_color=e1bd79", "markers": ["Total Commits", "Total PRs"]},
+    {"file": "languages.svg", "url": "https://github-readme-stats-fork.vercel.app/api/top-langs/?username=EricN2907&theme=dracula&hide_border=true&layout=compact&disable_animations=true&bg_color=132b23&title_color=e1bd79&text_color=f2ead7", "markers": ["Most Used Languages"]},
+    {"file": "streak.svg", "url": "https://streak-stats.demolab.com/?user=EricN2907&theme=dracula&hide_border=true&disable_animations=true&background=132B23&ring=E1BD79&fire=D96864&currStreakNum=F2EAD7&sideNums=F2EAD7&currStreakLabel=E1BD79&sideLabels=E1BD79&dates=C2CDBD", "markers": ["Total Contributions", "Current Streak"]},
     {"file": "activity.svg", "url": "https://github-readme-activity-graph.vercel.app/graph?username=EricN2907&theme=dracula", "markers": ["Contributions"]},
 ]
 MAX_BYTES = 2 * 1024 * 1024
