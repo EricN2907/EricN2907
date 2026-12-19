@@ -3,21 +3,28 @@ name: generate animation
 on:
   # Tự động chạy mỗi 24 giờ
   schedule:
-    - cron: "0 0 * * *" 
-  
+    - cron: "0 0 * * *"
+
   # Cho phép chạy thủ công bất cứ lúc nào
   workflow_dispatch:
-  
+
   # Chạy mỗi khi có thay đổi ở nhánh main
   push:
     branches:
     - main
 
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    
+
     steps:
       # Tạo ra file snake dưới dạng SVG hoạt hình
       - name: generate github-contribution-grid-snake.svg
@@ -25,11 +32,11 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%238b5cf6&color_dots=%23d8dbe5,%23c4b5fd,%23a78bfa,%238b5cf6,%236d28d9
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ff79c6&color_dots=%23545b70,%237c6baa,%239b7ed9,%23bd93f9,%23ff79c6
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          
+
       # Đẩy file đã tạo lên nhánh 'output' để lưu trữ
       - name: push github-contribution-grid-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

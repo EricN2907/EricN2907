@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Nguyễn Hoàng Nam 👋🦆</h1>
-<p align="center"><b>Backend in progress. Curiosity always on.</b><br /><sub>C# &amp; .NET · APIs · Coffee &amp; lo-fi</sub></p>
+<p align="center"><b>Building APIs. Learning in public.</b><br /><sub>C# &amp; .NET · APIs · Coffee &amp; lo-fi</sub></p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1200&amp;color=BD93F9&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=65&amp;lines=Hi+there!+Welcome+to+my+little+corner.;Learning+C%23%2C+.NET+%26+Node.js;Coffee%2C+code%2C+and+one+more+commit.;Hope+you+have+a+good+day!" width="560" alt="Welcome! Learning C#, .NET and Node.js, one commit at a time." /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1200&amp;color=BD93F9&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=55&amp;lines=Hi+there!+Welcome+to+my+little+corner.;Learning+C%23%2C+.NET+%26+Node.js;Coffee%2C+code%2C+and+one+more+commit.;Hope+you+have+a+good+day!" width="560" alt="Welcome! Learning C#, .NET and Node.js, one commit at a time." /></a>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="https://discord.com/users/935763643721711626"><img src="https://img.shields.io/badge/Discord-282A36?style=for-the-badge&amp;logo=discord&amp;logoColor=BD93F9" alt="Discord" /></a>
 </p>
 
-<p align="center"><a href="#about-me">About</a> · <a href="#tech-stack">Tech stack</a> · <a href="#github-activity">Activity</a> · <a href="#off-the-keyboard">Off the keyboard</a></p>
+<p align="center"><a href="#about-me">About</a> · <a href="#discord-and-spotify">Discord + Spotify</a> · <a href="#tech-stack">Tech stack</a> · <a href="#github-activity">Activity</a> · <a href="#off-the-keyboard">Off the keyboard</a></p>
 
 ---
 
@@ -19,14 +19,26 @@
 
 ## ☕ A little about me
 
-I'm **Nam**, working toward becoming a **backend / full-stack developer**, with **.NET first**. I enjoy learning how things work, building useful APIs, and turning small ideas into something people can use.
+I'm **Nam**, a developer learning to build useful things with **C# and .NET**. My focus is backend development, from a clear API contract to the data behind it.
 
 - 🌱 Exploring **Clean Architecture**, **EF Core**, and **cloud infrastructure**.
 - 🎯 Building toward scalable products that solve real problems.
-- 🚀 My 2026 challenge: **500+ commits**, one small improvement at a time.
+- 🧩 Learning by shipping small improvements and understanding the trade-offs behind them.
 - 🎧 Usually coding at a coffee shop with a lo-fi playlist nearby.
 
 > `while (!Success) { tryAgain(); if (Success) improve(); }`
+
+<a id="discord-and-spotify"></a>
+
+## 💬 Discord & 🎵 Spotify
+
+<p align="center">
+  <a href="https://discord.com/users/935763643721711626"><img src="https://lanyard.cnrad.dev/api/935763643721711626?theme=dark&amp;bg=282a36&amp;animated=true&amp;animatedDecoration=true&amp;showDisplayName=true&amp;borderRadius=16px" width="480" alt="Nam on Discord, including Spotify activity when shared" /></a>
+</p>
+
+<p align="center">
+  <a href="https://spotify-github-profile-ericn.vercel.app/api"><img src="./assets/spotify.svg" width="480" alt="Spotify playback is unavailable while the account connection is being restored" /></a>
+</p>
 
 <a id="tech-stack"></a>
 
@@ -48,6 +60,14 @@ I'm **Nam**, working toward becoming a **backend / full-stack developer**, with 
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,html,css,git,github,obsidian&amp;theme=dark" alt="JavaScript, HTML, CSS, Git, GitHub and Obsidian" /></a>
 </p>
 
+### 🌱 What I'm exploring next
+
+| Focus | Questions I'm working through |
+| :--- | :--- |
+| **Clean Architecture** | Where should each responsibility live? |
+| **EF Core** | How do queries, relationships, and transactions fit together? |
+| **Cloud infrastructure** | What does it take to run an API beyond localhost? |
+
 ---
 
 <a id="github-activity"></a>
@@ -55,26 +75,29 @@ I'm **Nam**, working toward becoming a **backend / full-stack developer**, with 
 ## 📊 One commit at a time
 
 <p align="center">
-  <img src="https://github-readme-stats-fork.vercel.app/api?username=EricN2907&amp;theme=dracula&amp;hide_border=true&amp;include_all_commits=true" width="480" alt="Nam's GitHub statistics" />
-  <img src="https://github-readme-stats-fork.vercel.app/api/top-langs/?username=EricN2907&amp;theme=dracula&amp;hide_border=true&amp;layout=compact" width="340" alt="Most-used languages across repositories" />
+  <img src="./assets/stats.svg" width="480" alt="Nam's GitHub statistics" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EricN2907&amp;theme=dracula&amp;hide_border=true" width="520" alt="GitHub contribution streak" />
+  <img src="./assets/languages.svg" width="480" alt="Most-used languages across repositories" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img src="./assets/activity.svg" width="100%" alt="GitHub contribution graph snapshot from November 26, 2026" /></a>
+  <img src="./assets/streak.svg" width="480" alt="GitHub contribution streak" />
 </p>
-<p align="center"><sub>Contribution graph snapshot &middot; November 26, 2026</sub></p>
+
+<p align="center">
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img src="./assets/activity.svg" width="100%" alt="GitHub contribution graph; see card update dates below" /></a>
+</p>
+<p align="center"><sub><a href="./assets/card-status.json">Card update dates</a> · <a href="./assets/CREDITS.md">Sources</a></sub></p>
 
 <details>
 <summary><b>🏆 A few milestones along the way</b></summary>
 <br />
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="./assets/trophies-mobile.svg" width="360" alt="GitHub profile trophy snapshot from December 18, 2026" /></a>
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="./assets/trophies-mobile.svg" width="360" alt="GitHub profile trophies; see card update dates" /></a>
 </p>
-<p align="center"><sub>Trophy snapshot &middot; December 18, 2026 &middot; <a href="./assets/CREDITS.md">Sources &amp; licenses</a></sub></p>
+<p align="center"><sub><a href="./assets/CREDITS.md">Sources &amp; licenses</a></sub></p>
 </details>
 
 ### 🐍 Little commits add up
@@ -96,18 +119,6 @@ Coffee-shop study sessions, lo-fi music, and a relaxing game when a bug needs a 
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3lrMHh4MWdtbHp6OXptZHUxM3VvejB5OWd1MnFnMW03d2F6anRqbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oKIPnAiaMCws8nOsE/giphy.webp" width="360" alt="A little coding break" />
 </p>
 
-### 💬 Find me on Discord
-
-<p align="center">
-  <a href="https://discord.com/users/935763643721711626"><img src="https://lanyard.cnrad.dev/api/935763643721711626?theme=dark&amp;bg=282a36&amp;animated=true&amp;animatedDecoration=true&amp;borderRadius=15px&amp;v=3" alt="Nam's Discord presence — click to open profile" /></a>
-</p>
-
-### 🎵 The soundtrack to my commits
-
-<p align="center">Lo-fi on. Coffee ready. Back to building.</p>
-
-<!-- Spotify widget temporarily hidden until authentication is restored: https://spotify-github-profile-ericn.vercel.app/api -->
-
 <details>
 <summary><b>💭 A little inspiration</b></summary>
 <br />
@@ -118,4 +129,4 @@ Coffee-shop study sessions, lo-fi music, and a relaxing game when a bug needs a 
 
 ---
 
-<p align="center"><b>Thanks for stopping by 🤝</b><br />Let's learn, build, and grow together.<br /><br /><a href="mailto:nemnguyenhoang2907@gmail.com">nemnguyenhoang2907@gmail.com</a></p>
+<p align="center"><b>Have an idea? Let's build something useful. 🤝</b><br />Always happy to talk code, learning, and new ideas.<br /><br /><a href="mailto:nemnguyenhoang2907@gmail.com">nemnguyenhoang2907@gmail.com</a></p>
