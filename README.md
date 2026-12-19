@@ -103,8 +103,8 @@ I'm **Nam**, a developer learning to build useful things with **C# and .NET**. M
 ### 🐍 Little commits add up
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricN2907/EricN2907/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/EricN2907/EricN2907/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving through my GitHub contribution grid" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricN2907/EricN2907/output/github-contribution-grid-snake-dark.svg?v=purple-20261220" />
+  <img src="https://raw.githubusercontent.com/EricN2907/EricN2907/output/github-contribution-grid-snake.svg?v=purple-20261220" width="100%" alt="Animated snake moving through my GitHub contribution grid" />
 </picture>
 
 ---
