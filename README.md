@@ -20,7 +20,7 @@
 
 ## ☕ A little about me
 
-I'm **Nam**, a developer learning to build useful things with **C# and .NET**. My focus is backend development, from a clear API contract to the data behind it.
+I'm **Nam**, a developer learning to build useful things with **C# and .NET**. My focus is backend development, from a clear API contract to the data behind it. I'm also just getting started with **Rust and Go**, learning the basics through small exercises and projects.
 
 - 🌱 Exploring **Clean Architecture**, **EF Core**, and **cloud infrastructure**.
 - 🎯 Building toward scalable products that solve real problems.
@@ -37,9 +37,7 @@ I'm **Nam**, a developer learning to build useful things with **C# and .NET**. M
   <a href="https://discord.com/users/935763643721711626"><img src="https://lanyard.cnrad.dev/api/935763643721711626?theme=dark&amp;bg=132b23&amp;animated=true&amp;animatedDecoration=true&amp;showDisplayName=true&amp;borderRadius=16px" width="480" alt="Nam on Discord, including Spotify activity when shared" /></a>
 </p>
 
-<p align="center">
-  <a href="https://spotify-github-profile-ericn.vercel.app/api"><img src="./assets/spotify.svg" width="480" alt="Spotify playback is unavailable while the account connection is being restored" /></a>
-</p>
+<p align="center"><sub>What I'm up to, and what I'm listening to on Spotify, when shared through Discord.</sub></p>
 
 <a id="tech-stack"></a>
 
@@ -61,10 +59,17 @@ I'm **Nam**, a developer learning to build useful things with **C# and .NET**. M
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,html,css,git,github,obsidian&amp;theme=dark" alt="JavaScript, HTML, CSS, Git, GitHub and Obsidian" /></a>
 </p>
 
+<p><b>Just getting started</b></p>
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,go&amp;theme=dark" alt="Rust and Go - currently learning the basics" /></a>
+  <br /><sub>Learning Rust and Go, one small exercise at a time.</sub>
+</p>
+
 ### 🌱 What I'm exploring next
 
 | Focus | Questions I'm working through |
 | :--- | :--- |
+| **Rust & Go (beginner)** | Learning syntax, basic types, and small programs. |
 | **Clean Architecture** | Where should each responsibility live? |
 | **EF Core** | How do queries, relationships, and transactions fit together? |
 | **Cloud infrastructure** | What does it take to run an API beyond localhost? |

@@ -11,6 +11,6 @@ The statistics below are saved snapshots, refreshed daily by GitHub Actions. A f
 
 Trophy ranks are community-generated metrics, not GitHub-issued awards. Original copyright notices are preserved in the linked licenses. Provider metrics have different scopes and are not combined into one total.
 
-spotify.svg is an original status card, not a music snapshot. The existing Spotify widget currently fails authentication. Discord presence remains live through Lanyard and includes Spotify activity when the account shares it.
+Discord presence is displayed through Lanyard and includes Spotify activity when the account shares it. The unused static Spotify error card was removed to avoid contradicting live playback.
 
 `holiday-header.svg` and `holiday-footer.svg` are original vector decorations for the Christmas and Tết editions of this profile.
