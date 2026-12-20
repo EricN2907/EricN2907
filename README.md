@@ -37,7 +37,10 @@ I'm **Nam**, a developer learning to build useful things with **C# and .NET**. M
   <a href="https://discord.com/users/935763643721711626"><img src="https://lanyard.cnrad.dev/api/935763643721711626?theme=dark&amp;bg=132b23&amp;animated=true&amp;animatedDecoration=true&amp;showDisplayName=true&amp;borderRadius=16px" width="480" alt="Nam on Discord, including Spotify activity when shared" /></a>
 </p>
 
-<p align="center"><sub>What I'm up to, and what I'm listening to on Spotify, when shared through Discord.</sub></p>
+<p align="center">
+  <a href="https://spotify-github-profile-ericn.vercel.app/redirect"><img src="https://spotify-github-profile-ericn.vercel.app/api?background_color=132b23&amp;border_color=385047&amp;show_status=true" width="480" alt="Nam's Spotify: currently playing or recently played track" /></a>
+</p>
+<p align="center"><sub>Discord presence above; music directly from Spotify below. Click the music card to open the track.</sub></p>
 
 <a id="tech-stack"></a>
 
