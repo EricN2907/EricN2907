@@ -12,8 +12,6 @@
   <a href="https://discord.com/users/935763643721711626"><img src="https://img.shields.io/badge/Discord-132B23?style=for-the-badge&amp;logo=discord&amp;logoColor=E1BD79" alt="Discord" /></a>
 </p>
 
-<p align="center"><a href="#about-me">About</a> · <a href="#discord-and-spotify">Discord + Spotify</a> · <a href="#tech-stack">Tech stack</a> · <a href="#github-activity">Activity</a> · <a href="#off-the-keyboard">Off the keyboard</a></p>
-
 ---
 
 <a id="about-me"></a>
