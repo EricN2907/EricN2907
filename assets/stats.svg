@@ -8,11 +8,11 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Nguy&#7877;n Ho&#224;ng Nam's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1, Total Commits  : 1, Total PRs: 169, Total Issues: 5, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 1, Total Commits  : 1, Total PRs: 170, Total Issues: 5, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #e1bd79;
+            fill: #a5b4fc;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -21,7 +21,7 @@
           }
 
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #f2ead7;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #e6edf3;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -32,25 +32,25 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f2ead7;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6edf3;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
 
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #d96864;
+      fill: #818cf8;
       display: none;
     }
 
     .rank-circle-rim {
-      stroke: #e1bd79;
+      stroke: #a5b4fc;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #e1bd79;
+      stroke: #a5b4fc;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -66,7 +66,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 118.50126844021545;
+        stroke-dashoffset: 118.43481372408688;
       }
     }
 
@@ -104,7 +104,7 @@
           height="99%"
           stroke="#e4e2e2"
           width="449"
-          fill="#132b23"
+          fill="#161b22"
           stroke-opacity="0"
         />
 
@@ -166,7 +166,7 @@
         x="199.01"
         y="12.5"
         data-testid="commits"
-      >1.2k</text>
+      >1.3k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -177,7 +177,7 @@
         x="199.01"
         y="12.5"
         data-testid="prs"
-      >169</text>
+      >170</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">

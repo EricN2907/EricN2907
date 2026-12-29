@@ -20,6 +20,6 @@ If authentication fails again, check safe token-refresh diagnostics in Vercel. K
 
 ## Holiday edition and commit dates
 
-The Christmas header and Tết footer are self-contained SVGs. The statistics keep their validated data and use a green/gold palette; Discord presence and Spotify playback appear in separate cards.
+The profile uses a slate and indigo palette. The Tết footer is a self-contained SVG. The Profile Views badge uses the existing Komarev counter for `EricN2907` directly so it can update independently of the daily statistics workflow.
 
-This holiday edition was implemented on **2026-12-20**. At the owner's request, its feature commits use earlier author dates for contribution-calendar placement; committer dates retain the actual time of work. The author dates are not a historical work log.
+The original holiday edition was implemented on **2026-12-20**. At the owner's request, its feature commits use earlier author dates for contribution-calendar placement; committer dates retain the actual time of work. The author dates are not a historical work log.

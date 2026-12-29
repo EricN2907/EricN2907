@@ -13,4 +13,4 @@ Trophy ranks are community-generated metrics, not GitHub-issued awards. Original
 
 Discord presence is displayed through Lanyard and includes Spotify activity when the account shares it. The unused static Spotify error card was removed to avoid contradicting live playback.
 
-`holiday-header.svg` and `holiday-footer.svg` are original vector decorations for the Christmas and Tết editions of this profile.
+The [Profile Views counter](https://github.com/antonkomarev/github-profile-views-counter) is served by Komarev. The Tết greeting in `holiday-footer.svg` is an original vector illustration.
